@@ -11,7 +11,7 @@ import os
 
 SENTENCE = (
     "This repo's LICENSE, three README badges, and novella-sized "
-    "transcript bundle all clock in every morning just to escort "
+    "transcript bundle all clock in every morning just to chaperone "
     "one sentence to its output file."
 )
 
